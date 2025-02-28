@@ -1,0 +1,2 @@
+Welcome to the SIGMA-WEBSITE wiki!
+U ARE MY SIGMA OOOOOOOOOOOOOOOOOOOOOOOOOO U R MY SIGMA (forgot the rest)
